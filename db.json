@@ -1,0 +1,35 @@
+{
+  "todoList": [
+    {
+      "task": "mmmmmm",
+      "time": "9:28:28 PM",
+      "checked": true,
+      "update": false,
+      "id": 3
+    },
+    {
+      "task": "ewewr",
+      "time": "9:11:49 PM",
+      "checked": true,
+      "update": false,
+      "id": 6
+    },
+    {
+      "task": "ewfwf",
+      "time": "9:13:50 PM",
+      "checked": true,
+      "update": false,
+      "id": 7
+    }
+  ],
+  "register": [
+    {
+      "userName": "xxx123",
+      "password": "123456789",
+      "fullName": "zara",
+      "email": "abc@gmail.com",
+      "phoneNo": "8989898989",
+      "id": 1
+    }
+  ]
+}
